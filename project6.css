@@ -6,13 +6,15 @@ scroll-behavior: smooth;}
 :root{
     --button:burlywood;
     --section:black;
-    --background:white;}
+    --background:white;
+--text:rgb(187, 187, 187);}
+body{background-color: rgb(241, 238, 238);}
 #Home{
 background-size: cover;
 height: 600px;
 background: linear-gradient(to right, rgba(0, 0, 0, 0.5 ), rgba(0, 0, 0, 0.3)), url(picture\ of\ hotel\ 2.jpg);}
-h1{color:var(--background)}
-a{color: var(--background);
+.home h1{color:var(--background)}
+.home a{color: var(--background);
 text-decoration: none;
 padding: 10px;
 transition: backgroundcolor 5s ease 2s ;}
@@ -25,32 +27,38 @@ margin: 25px;}
  .section{display: flex;
     flex-direction: column;
 align-items: center;
-gap:85px;}
+gap: 15px;}
 .welcome{color: var(--button);
 padding-top: 15px;}
-.div{font-size: 100px;}
-.div span{color: var(--button);}
-.p{color: var(--background);}
+.div{font-size: 100px;
+color: var(--background);}
+.span{color: var(--button);
+font-style: italic;
+align-items: center;
+font-size: 100px;}
+.p{color: var(--text);
+padding-bottom: 15px;}
 .reserve{background-color: transparent;
 border: 1px solid var(--button);
 color: var(--background);
 margin-top: 15px;
 padding: 13px;
-transition: backgroundcolor 5s ease 2s ;}
+transition: background-color 1s;}
 .reserve:hover{background-color: var(--button);}
 .button{
     display: flex;
 justify-content: center;
 gap: 35px;}
-.button:hover{transition: backgroundcolor 5s ease 2s ;}
 .explore:hover{transform: translateY(-10px);}
 .stay:hover{transform: translateY(-10px);
 color: gray;
 background-color: var(--background);}
 .explore{padding: 10px;
 background-color: var(--button);
-border:none;}
+border:none;
+transition: transform 1s;}
 .stay{padding: 10px;
 border: 1px solid var(--background);
 color: var(--background);
+transition: transform 1s;
 background-color: transparent;}
